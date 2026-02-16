@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hotel CRUD App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Hotel CRUD App</h1>
+
+  <form id="Hotel-Form">
+    <input type="text" id="itemName" placeholder="Enter Item Name" required>
+    <input type="text" id="price" placeholder="Enter Price" required>
+    <button id="save-button" type="submit">Save Hotel</button>
+  </form>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+    </tr>
+    
+  </thead>
+  <tbody id="Hotel List"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
